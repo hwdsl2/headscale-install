@@ -21,7 +21,7 @@
 
 - **Docker VPN：** [WireGuard](https://github.com/hwdsl2/docker-wireguard/blob/main/docs/README-zh.md)、[OpenVPN](https://github.com/hwdsl2/docker-openvpn/blob/main/docs/README-zh.md)、[IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server/blob/master/README-zh.md)、[Headscale](https://github.com/hwdsl2/docker-headscale/blob/main/docs/README-zh.md)
 - **AI：** [自托管 AI 套件](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md)，用于本地 LLM、聊天、RAG、语音和 AI 工具
-- **图书：** [Privacy Tools in the Age of AI](https://books2read.com/privacy) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide)
+- **图书：** [Privacy Tools in the Age of AI](https://books2read.com/privacy?store=amazon) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## 系统要求
 
@@ -302,7 +302,7 @@ sudo bash headscale.sh --auto \
 
 ## 延伸阅读
 
-📚 如需了解更多保护在线隐私的方法，请参阅 [Privacy Tools in the Age of AI](https://books2read.com/privacy)。
+📚 如需了解更多保护在线隐私的方法，请参阅 [Privacy Tools in the Age of AI](https://books2read.com/privacy?store=amazon)。
 
 ## 授权协议
 
